@@ -10,3 +10,9 @@ At the moment four different stages are defined:
 - `production`  Runs on a MongoDB replication set as database and requires JWT based authorization for the usage of the REST interfaces.
 
 The different stages also differ in granularity and handling of log output and strength of preconfigured passwords.
+
+To set the value in Windows, type the following command in the command prompt or PowerShell
+`> setx voting.stage development`
+
+Linux and Mac user know how to set an environment variable.
+
