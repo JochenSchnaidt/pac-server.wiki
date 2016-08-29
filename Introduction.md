@@ -14,5 +14,5 @@ The application requires a running and initialized instance of MongoDB on start 
 [2. Setup Database] (https://github.com/JochenSchnaidt/pac-server/wiki/Setup-Database)  
 [2.1 Installation development environment](https://github.com/JochenSchnaidt/pac-server/wiki/Installation-of-development-environment)  
 [2.2 Installation production environment](https://github.com/JochenSchnaidt/pac-server/wiki/Installation-of-production-environmentt)  
-[3. Eclipse Setup] (https://github.com/JochenSchnaidt/pac-server/wiki/Eclipse-Setup)
+[3. Eclipse Setup] (https://github.com/JochenSchnaidt/pac-server/wiki/Eclipse-Setup)  
 [4. Start the application] (https://github.com/JochenSchnaidt/pac-server/wiki/Start-the-application)  
