@@ -1,8 +1,8 @@
-The installation database is a single instance MongoDB. The application is designed to work with authentication even on development level. To keep the installation as simple as easy, default scripts for the basic setup are provided. 
+The development database is a single instance MongoDB. The application is designed to work with authentication even on development level. To keep the installation as simple as easy, default scripts for the basic setup are provided. 
 
 ### Prepare the file system to host the MongoDB 
 
-On the root directory create a directory structure like shown in the picture. Place the initialization scripts from the tools repository in the “dev” directory.
+On the root directory create a directory structure like shown in the picture. Place the initialization scripts from the tools repository in the "dev" directory.
 
 ### Setup the actual database
 * Start the MongoDB via command prompt  
