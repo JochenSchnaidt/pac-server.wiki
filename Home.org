@@ -4,3 +4,6 @@ This Wiki provides basic information the server side application of Voting PoC.
 
 ** Content
 1. [[https://github.com/JochenSchnaidt/pac-server/wiki/Prepare-system-environment][Prepare system environment]]
+2. [[https://github.com/JochenSchnaidt/pac-server/wiki/Setup-Database][Setup Database]]
+2.1 [[https://github.com/JochenSchnaidt/pac-server/wiki/Installation-of-development-environment][Installation development environment]]
+2.2 [[https://github.com/JochenSchnaidt/pac-server/wiki/Installation-of-production-environmentt][Installation production environment]]
