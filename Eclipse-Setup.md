@@ -12,6 +12,7 @@ There are two formatter files provided in the [pac-tools](https://github.com/Joc
 
 ### Source Code Clean Up
 Go to "Window / Preferences", select "Java / Code Style / Clean Up" push "Import..." select file "Voting_Clean_Up.xml" from the pac-tools repository.  
+
 The result should look like this:
 ![Eclipse Code Style, Clean Up](https://github.com/JochenSchnaidt/pac-tools/blob/master/documentation/eclipse_formatter_clean_up.png)
 
@@ -27,10 +28,10 @@ To enable Eclipse to show the native Java code, it is useful to use a JDK in Ecl
 The result should look like this:   
 ![Eclipse JRE from JDK](https://github.com/JochenSchnaidt/pac-tools/blob/master/documentation/eclipse_jre.png)
 
-### Known Issues
+## Known Issues
 The following issues are known to the current version.
 
-## Known issues with Spring Profiles, Eclipse and JRE configuration
+### Known issues with Spring Profiles, Eclipse and JRE configuration
 For some not yet identified reasons, when the application profile is set via Eclipse Run Configurations, it is possible that the "temp" folder of Windows systems directs to a protected system folder. If the error occurs on your machine, add the temp directory as JRE parameter in Eclipse.
 
 ![Eclipse Run Configurations](https://github.com/JochenSchnaidt/pac-tools/blob/master/documentation/eclipse_run_configurations.png)
