@@ -30,7 +30,7 @@ MongoDB expects an ASCII or UTF-8 encoded keyfile. While the "cmd.exe" generates
     `> rs.status()`  
     Check the host and port number of the PRIMARY node, see image
 * Execute the following js scripts via mongo shell   
-   Note: check if you need an additional "--port" or "--host" parameter to execute these scripts on the primary node  
+   **Note:** check if you need an additional "--port" or "--host" parameter to execute these scripts on the primary node  
    `> mongo 02_prepare_database.js`  
    `> mongo 03_databasae_user.js`  
    `> mongo 04_init_database.js`  
@@ -57,7 +57,7 @@ To start the mongo shell to connect as application user use:
 `> mongo -u voting_app -p 12345678 --authenticationDatabase application_users`
 
 ### Script overview
-The scripts for development and production setup both execute the same setup:
+The scripts for development and production setup both execute the same setup:  
 1. An administrator is added who has the privileges to manage other users  
 2. A new database called "application_users" is created  
     Database "application_users" is the central store of all technical user accounts which are used by applications to secure the access to the database.  
