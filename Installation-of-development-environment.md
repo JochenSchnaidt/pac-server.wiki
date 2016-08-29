@@ -32,4 +32,3 @@ To start the mongo shell to connect as administrator use:
 
 To start the mongo shell to connect as application user use:  
 `> mongo -u voting_app -p 12345678 --authenticationDatabase application_users`
-
