@@ -10,7 +10,8 @@ The application is built with
 The application requires a running and initialized instance of MongoDB on start up. All functions are exposed via REST interface. For monitoring purposes a JMX based interface is implemented. Authorization between client and server applications is secured by JWT.
 
 ## Content
-[1.  Prepare system environment](https://github.com/JochenSchnaidt/pac-server/wiki/Prepare-system-environment)  
-[2.  Setup Database] (https://github.com/JochenSchnaidt/pac-server/wiki/Setup-Database)  
+[1. Prepare system environment](https://github.com/JochenSchnaidt/pac-server/wiki/Prepare-system-environment)  
+[2. Setup Database] (https://github.com/JochenSchnaidt/pac-server/wiki/Setup-Database)  
 [2.1 Installation development environment](https://github.com/JochenSchnaidt/pac-server/wiki/Installation-of-development-environment)  
 [2.2 Installation production environment](https://github.com/JochenSchnaidt/pac-server/wiki/Installation-of-production-environmentt)  
+[3. Eclipse Setup] (https://github.com/JochenSchnaidt/pac-server/wiki/Eclipse-Setup)
