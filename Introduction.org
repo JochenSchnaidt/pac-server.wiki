@@ -1,6 +1,6 @@
 This Wiki provides all informations about the server side application of Voting PoC.
 
-** General information
+## General information
 The application is built with
 * Java 8
 * Apache Maven
@@ -9,7 +9,7 @@ The application is built with
 
 The application requires a running and initialized instance of MongoDB on start up. All functions are exposed via REST interface. For monitoring purposes a JMX based interface is implemented.
 
-** Content
+## Content
 [[https://github.com/JochenSchnaidt/pac-server/wiki/Prepare-system-environment][Prepare system environment]]
 [[https://github.com/JochenSchnaidt/pac-server/wiki/Setup-Database][Setup Database]]
 [[https://github.com/JochenSchnaidt/pac-server/wiki/Installation-of-development-environment][Installation development environment]]
