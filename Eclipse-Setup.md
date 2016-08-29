@@ -11,13 +11,13 @@ TBD
 There are two formatter files provided in the [pac-tools](https://github.com/JochenSchnaidt/pac-tools) repository. 
 
 ### Source Code Clean Up
-Go to "Window / Preferences", select "Java / Code Style / Clean Up" push "Import..." select file "Voting_Clean_Up.xml" from the pac-tools repository.  
+Go to "Window / Preferences", select "Java / Code Style / Clean Up" push "Import..." select file "Voting_Clean_Up.xml" from the pac-tools repository. [Link](https://github.com/JochenSchnaidt/pac-tools/blob/master/eclipse/Voting_Clean_Up.xml)  
 
-The result should look like this:
+The result should look like this: 
 ![Eclipse Code Style, Clean Up](https://github.com/JochenSchnaidt/pac-tools/blob/master/documentation/eclipse_formatter_clean_up.png)
 
 ### Source Code Formatter
-Go to "Window / Preferences", select "Java / Code Style / Formatter" push "Import..." select file "Voting_Formatter.xml" from the pac-tools repository.  
+Go to "Window / Preferences", select "Java / Code Style / Formatter" push "Import..." select file "Voting_Formatter.xml" from the pac-tools repository. [Link](https://github.com/JochenSchnaidt/pac-tools/blob/master/eclipse/Voting_Formatter.xml)  
 
 The result should look like this:   
 ![Eclipse Code Style, Clean Up](https://github.com/JochenSchnaidt/pac-tools/blob/master/documentation/eclipse_formatter.png)
