@@ -16,20 +16,32 @@ The installation database is a single instance MongoDB. The application is desig
 
 On the root directory create a directory structure like shown in the picture. Place the initialization scripts from the tools repository in the “dev” directory.
 
-Setup the actual database
-1.    Start the MongoDB via command prompt
-      `> mongod –config init_mongo.conf`
-      Check if the start was successful via “log/database/init.log
-2.     Open a new command prompt and execute the js file via mongo shell 
-       `> mongo 01_prepare_database.js`
-3.    Shut down the MongoDB instance
-4.    Restart the the database with the other configuration file
-      `> mongod –config mongo.conf`
-      Check if the start was successful via “log/database/node.log"
-5.    Execute the following js scripts via mongo shell 
-      `> mongo 02_init_database_user.js`
-      `> mongo 03_init_database.js`
-6.    Import an initial data set with mongoimport (optional)
-      `> mongoimport -u voting_app -p 12345678 --authenticationDatabase application_users -d voting_poc -c users < users.json`
-      `> mongoimport -u voting_app -p 12345678 --authenticationDatabase application_users -d voting_poc -c votes < votes.json`
+### Setup the actual database
+* Start the MongoDB via command prompt  
+    `> mongod –config init_mongo.conf`  
+    Check if the start was successful via "log/database/init.log"
+* Open a new command prompt and execute the js file via mongo shell 
+    `> mongo 01_prepare_database.js`  
+* Shut down the MongoDB instance
+* Restart the the database with the other configuration file  
+    `> mongod –config mongo.conf`  
+    Check if the start was successful via "log/database/node.log"
+* Execute the following js scripts via mongo shell   
+    `> mongo 02_init_database_user.js`  
+    `> mongo 03_init_database.js`  
+* Import an initial data set with mongoimport (optional)  
+    `> mongoimport -u voting_app -p 12345678 --authenticationDatabase application_users -d voting_poc -c users < users.json`  
+    `> mongoimport -u voting_app -p 12345678 --authenticationDatabase application_users -d voting_poc -c votes < votes.json`
+
+MongoDB is now ready to be used in development mode.
+
+**Note:**  
+If your directory structure is differing from the proposed structure, you need to adapt the "init_mongo.conf" and "mongo.conf" configuration files.
+
+### Native working with the mongo shell
+To start the mongo shell to connect as administrator use:  
+`> mongo -u "databaseAdmin" -p "abc123" --authenticationDatabase "admin"`
+
+To start the mongo shell to connect as application user use:  
+`> mongo -u voting_app -p 12345678 --authenticationDatabase application_users`
 
