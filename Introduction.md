@@ -7,7 +7,8 @@ The application is built with
 * Spring Boot (version 1.3.5)
 * MongoDB (version 3.2.4)
 
-The application requires a running and initialized instance of MongoDB on start up. All functions are exposed via REST interface. For monitoring purposes a JMX based interface is implemented. Authorization between client and server applications is secured by JWT.
+The application requires a running and initialized instance of MongoDB on start up. All functions are exposed via REST interface. For monitoring purposes a JMX based interface is implemented. Authorization between client and server applications is secured by JWT.  
+The application is a three tier, multiple modules maven project. For further information see the corresponding pom.xml files.
 
 ## Content
 [1. Prepare system environment](https://github.com/JochenSchnaidt/pac-server/wiki/Prepare-system-environment)  
