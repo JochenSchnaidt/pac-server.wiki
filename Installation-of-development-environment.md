@@ -32,3 +32,12 @@ To start the mongo shell to connect as administrator use:
 
 To start the mongo shell to connect as application user use:  
 `> mongo -u voting_app -p 12345678 --authenticationDatabase application_users`
+
+### Script overview
+The scripts for development and production setup both execute the same setup:  
+1. An administrator is added who has the privileges to manage other users  
+2. A new database called "application_users" is created  
+    Database "application_users" is the central store of all technical user accounts which are used by applications to secure the access to the database.  
+3. A new application user "voting_app" is added to the database.  
+4. Index creation  
+   The application uses the email address as unique identifier for authentication. Therefore a unique index is created on the field in the according "users" collection.
