@@ -5,7 +5,13 @@ Version: Neon Release (4.6.0)
 ![Eclipse about](https://github.com/JochenSchnaidt/pac-tools/blob/master/documentation/eclipse_about.png)
 
 ## Import of Project
-TBD
+The application is a multi module maven project an can be imported via Eclipse Maven Import.
+* Therefore click right on the Projet Explorer and choose "Import" navigate to "Maven / Existing Maven Projects"  
+   ![Import server project 1](https://github.com/JochenSchnaidt/pac-tools/blob/master/documentation/server_import_1.png)
+* Navigate to the git repository folder and add it as "Root Directory". Push "Finish"  
+   ![Import server project 2](https://github.com/JochenSchnaidt/pac-tools/blob/master/documentation/server_import_2.png)
+* The imported project is shown as followed in Eclipse  
+   ![Imported server project](https://github.com/JochenSchnaidt/pac-tools/blob/master/documentation/server_imported.png)
 
 ## Import Code Formatter
 There are two formatter files provided in the [pac-tools](https://github.com/JochenSchnaidt/pac-tools) repository. 
