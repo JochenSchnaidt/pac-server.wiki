@@ -4,9 +4,15 @@ Eclipse Java EE IDE for Web Developers.
 Version: Neon Release (4.6.0)
 ![Eclipse about](https://github.com/JochenSchnaidt/pac-tools/blob/master/documentation/eclipse_about.png)
 
+## General workspace settings
+* Text file encoding: UTF-8
+* New text file delimiter: UNIX
+
+![Eclipse workspace settings](https://github.com/JochenSchnaidt/pac-tools/blob/master/documentation/eclipse_workspace_settings.png)
+
 ## Import of Project
-The application is a multi module maven project an can be imported via Eclipse Maven Import.
-* Therefore click right on the Projet Explorer and choose "Import" navigate to "Maven / Existing Maven Projects"  
+The application is a multi module maven project and can be imported via Eclipse Maven Import.
+* Therefore click right on the Project Explorer and choose "Import" navigate to "Maven / Existing Maven Projects"  
    ![Import server project 1](https://github.com/JochenSchnaidt/pac-tools/blob/master/documentation/server_import_1.png)
 * Navigate to the git repository folder and add it as "Root Directory". Push "Finish"  
    ![Import server project 2](https://github.com/JochenSchnaidt/pac-tools/blob/master/documentation/server_import_2.png)
