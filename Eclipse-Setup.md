@@ -10,6 +10,9 @@ Version: Neon Release (4.6.0)
 
 ![Eclipse workspace settings](https://github.com/JochenSchnaidt/pac-tools/blob/master/documentation/eclipse_workspace_settings.png)
 
+Let Eclipse also remove trailing whitespaces in comments
+![Eclipse editor settings](https://github.com/JochenSchnaidt/pac-tools/blob/master/documentation/eclipse_java_editor.png)
+
 ## Import of Project
 The application is a multi module maven project and can be imported via Eclipse Maven Import.
 * Therefore click right on the Project Explorer and choose "Import" navigate to "Maven / Existing Maven Projects"  
