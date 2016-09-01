@@ -13,15 +13,6 @@ Version: Neon Release (4.6.0)
 Let Eclipse also remove trailing whitespaces in comments
 ![Eclipse editor settings](https://github.com/JochenSchnaidt/pac-tools/blob/master/documentation/eclipse_java_editor.png)
 
-## Import of Project
-The application is a multi module maven project and can be imported via Eclipse Maven Import.
-* Therefore click right on the Project Explorer and choose "Import" navigate to "Maven / Existing Maven Projects"  
-   ![Import server project 1](https://github.com/JochenSchnaidt/pac-tools/blob/master/documentation/server_import_1.png)
-* Navigate to the git repository folder and add it as "Root Directory". Push "Finish"  
-   ![Import server project 2](https://github.com/JochenSchnaidt/pac-tools/blob/master/documentation/server_import_2.png)
-* The imported project is shown as followed in Eclipse  
-   ![Imported server project](https://github.com/JochenSchnaidt/pac-tools/blob/master/documentation/server_imported.png)
-
 ## Import Code Formatter
 There are two formatter files provided in the [pac-tools](https://github.com/JochenSchnaidt/pac-tools) repository. 
 
@@ -42,6 +33,16 @@ To enable Eclipse to show the native Java code, it is useful to use a JDK in Ecl
   
 The result should look like this:   
 ![Eclipse JRE from JDK](https://github.com/JochenSchnaidt/pac-tools/blob/master/documentation/eclipse_jre.png)
+
+
+## Import of Project
+The application is a multi module maven project and can be imported via Eclipse Maven Import.
+* Therefore click right on the Project Explorer and choose "Import" navigate to "Maven / Existing Maven Projects"  
+   ![Import server project 1](https://github.com/JochenSchnaidt/pac-tools/blob/master/documentation/server_import_1.png)
+* Navigate to the git repository folder and add it as "Root Directory". Push "Finish"  
+   ![Import server project 2](https://github.com/JochenSchnaidt/pac-tools/blob/master/documentation/server_import_2.png)
+* The imported project is shown as followed in Eclipse  
+   ![Imported server project](https://github.com/JochenSchnaidt/pac-tools/blob/master/documentation/server_imported.png)
 
 ## Known Issues
 The following issues are known to the current version.
