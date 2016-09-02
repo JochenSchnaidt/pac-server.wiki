@@ -8,7 +8,7 @@ On the root directory create a directory structure like shown in the picture. Pl
 * Start the MongoDB via command prompt  
     `> mongod –config init_mongo.conf`  
     Check if the start was successful via "log/database/init.log"
-* Open a new command prompt and execute the js file via mongo shell 
+* Open a new command prompt and execute the js file via mongo shell  
     `> mongo 01_prepare_database.js`  
 * Shut down the MongoDB instance
 * Restart the the database with the other configuration file  
