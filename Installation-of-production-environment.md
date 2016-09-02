@@ -46,6 +46,9 @@ MongoDB is now ready to be used in production mode.
 **Important:**  
 Names of users and databases are suggestions for the PoC and needed to be adapted according to enterprise standards and compliance during setup of the actual database 
 
+The imported administrator acount can be accessed with the following credentials:  
+`email: "initial_administrator@no_valid_domain.___"`     
+`password: "absolutly_secret_password"`    
 Delete the imported administrator account after a native person was granted with the administrator role.
 
 
